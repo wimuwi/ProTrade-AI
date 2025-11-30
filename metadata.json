@@ -1,0 +1,5 @@
+{
+  "name": "ProTrade AI - 주식 분석 에이전트",
+  "description": "Gemini AI 기반의 실시간 주식 시장 분석, 뉴스 검색 및 기술적 차트 분석을 제공하는 지능형 HTS 에이전트입니다.",
+  "requestFramePermissions": []
+}
